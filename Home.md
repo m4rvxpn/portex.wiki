@@ -17,6 +17,7 @@
 | [[bbot-Integration]] | Phantom-easm pipeline wiring, proxy, dedup |
 | [[Configuration]] | All flags, env vars, config file format |
 | [[Use-Cases]] | Red team, bug bounty, asset inventory, EASM, CI/CD |
+| [[Firewall-Lab]] | Docker lab for testing all 5 AI layers against live AI firewalls |
 
 ## Five AI Layers
 
